@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.pem
+*.key
+client_secret*.json
+accounts.json
+token*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage.json
+htmlcov/
